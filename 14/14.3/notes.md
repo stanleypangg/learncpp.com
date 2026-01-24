@@ -1,0 +1,18 @@
+Member functions
+- functions that belong to a class type (structs, classes, unions)
+- functons that are not member functions are called non-member functions (occassionally free function)
+- must be declared inside the class type defn
+- can be defined inside or outside the class type defn
+- call with dot notation
+    - all (non-static) member functions are called using an object of that type
+    - implicit object: object implicitly passed to the member function
+    - accessing objects within a member function uses the implicit object (no need for self. or this. syntax within the member function)
+        - there is this. syntax though if you need to avoid shadowing
+- member vars and funcs can be defined in any order
+    - unlike non-members, which may require an order depends on if compiler needs to see definition first
+    - we can access data members and member functions before they are defined
+    - to allow this, compiler
+        - implicitly forward declare member function
+        - move member func defn immediately after the end of the class defn
+- member func can be overloaded
+- possible to create class types w/no data members
